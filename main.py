@@ -41,7 +41,7 @@ os.environ["CHROMA_TELEMETRY"] = "false"
 CREDENTIALS_URL = "https://foreignervietnam.com/langchain/drive-folder.php"
 CREDENTIALS_TOKEN = os.getenv("CREDENTIALS_TOKEN")
 SERVICE_ACCOUNT_FILE = "/tmp/drive-folder.json"
-FOLDER_ID = "1rXRIAvC4wb63WjrAaj0UUiidpL2AiZzQ"
+FOLDER_ID = "1rAUTvaAgyTNzrj7u15vw5s2zNtK1QsDm"
 
 # ==== Gửi email ====
 resend.api_key = "re_DwokJ9W5_E7evBxTVZ2kVVGLPEd9puRuC"
@@ -50,7 +50,7 @@ def send_email(subject: str, content: str):
     try:
         resend.Emails.send({
             "from": "bot@bacninhtech.com",
-            "to": "dongbds88@gmail.com",
+            "to": "contact@bacninhtech.com",
             "subject": subject,
             "html": f"<p>{content}</p>",
         })
